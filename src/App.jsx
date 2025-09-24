@@ -8,7 +8,8 @@ const playerDataPromise = fetch('/players.json').then(res => res.json());
 
 function App() {
   const [toggle, setToggle] = useState(true);
-  const [coin, setCoin]=  useState(6000000)
+  const [coin, setCoin] = useState(6000000);
+  const [purchasedPlayers, setPurchasedPlayer] = useState([]);
   return (
     <>
       <header className='container mx-auto'>
@@ -27,8 +28,14 @@ function App() {
         </div>
         {
           toggle ? <Suspense fallback={<span className="loading loading-ring loading-xl"></span>}>
-            <Available playerDataPromise={playerDataPromise} coin={coin} setCoin={setCoin}></Available>
-          </Suspense> : <Selected></Selected>
+            <Available
+              playerDataPromise={playerDataPromise}
+              coin={coin}
+              setCoin={setCoin}
+              purchasedPlayers = {purchasedPlayers}
+              setPurchasedPlayer={setPurchasedPlayer}></Available>
+          </Suspense> :
+            <Selected purchasedPlayers={purchasedPlayers}></Selected>
         }
 
       </main>
