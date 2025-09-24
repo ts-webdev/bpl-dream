@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "player_name": "Shakib Al Hasan",
+        "country": "Bangladesh",
+        "playing_role": "All-rounder",
+        "bating_style": "Left-hand bat",
+        "bowling_style": "Slow left-arm orthodox",
+        "price": 950000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 2,
+        "player_name": "Tamim Iqbal",
+        "country": "Bangladesh",
+        "playing_role": "Batsman",
+        "bating_style": "Left-hand bat",
+        "bowling_style": "Right-arm offbreak",
+        "price": 800000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 3,
+        "player_name": "Mushfiqur Rahim",
+        "country": "Bangladesh",
+        "playing_role": "Wicketkeeper Batsman",
+        "bating_style": "Right-hand bat",
+        "bowling_style": "—",
+        "price": 750000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 4,
+        "player_name": "Mustafizur Rahman",
+        "country": "Bangladesh",
+        "playing_role": "Bowler",
+        "bating_style": "Left-hand bat",
+        "bowling_style": "Left-arm fast-medium",
+        "price": 850000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 5,
+        "player_name": "Mahmudullah Riyad",
+        "country": "Bangladesh",
+        "playing_role": "All-rounder",
+        "bating_style": "Right-hand bat",
+        "bowling_style": "Right-arm offbreak",
+        "price": 720000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 6,
+        "player_name": "Andre Russell",
+        "country": "West Indies",
+        "playing_role": "All-rounder",
+        "bating_style": "Right-hand bat",
+        "bowling_style": "Right-arm fast",
+        "price": 1200000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 7,
+        "player_name": "Chris Gayle",
+        "country": "West Indies",
+        "playing_role": "Batsman",
+        "bating_style": "Left-hand bat",
+        "bowling_style": "Right-arm offbreak",
+        "price": 1100000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 8,
+        "player_name": "David Miller",
+        "country": "South Africa",
+        "playing_role": "Batsman",
+        "bating_style": "Left-hand bat",
+        "bowling_style": "Right-arm offbreak",
+        "price": 1000000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 9,
+        "player_name": "Rashid Khan",
+        "country": "Afghanistan",
+        "playing_role": "Bowler",
+        "bating_style": "Right-hand bat",
+        "bowling_style": "Legbreak googly",
+        "price": 1100000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 10,
+        "player_name": "Kieron Pollard",
+        "country": "West Indies",
+        "playing_role": "All-rounder",
+        "bating_style": "Right-hand bat",
+        "bowling_style": "Right-arm medium",
+        "price": 1150000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 11,
+        "player_name": "Imrul Kayes",
+        "country": "Bangladesh",
+        "playing_role": "Batsman",
+        "bating_style": "Left-hand bat",
+        "bowling_style": "Right-arm offbreak",
+        "price": 600000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    },
+    {
+        "id": 12,
+        "player_name": "Sunil Narine",
+        "country": "West Indies",
+        "playing_role": "All-rounder",
+        "bating_style": "Left-hand bat",
+        "bowling_style": "Right-arm offbreak",
+        "price": 1050000,
+        "player_image": "https://i.ibb.co.com/zWqfb2Dm/image-272965-1747229142-1.jpg"
+    }
+]
