@@ -1,8 +1,11 @@
-import React from 'react';
+import React, { useState } from 'react';
 
-const Card = ({ playerData }) => {
+const Card = ({ playerData, coin, setCoin }) => {
+    const [choosePlayer, setChoosePlayer] = useState(false);
     const name = playerData.player_name;
     const image = playerData.player_image;
+    const price = playerData.price
+    
     return (
         <div className="card bg-base-100 shadow-sm p-4 border border-gray-100">
             <figure>
@@ -13,8 +16,17 @@ const Card = ({ playerData }) => {
             <div className="card-body">
                 <h2 className="card-title">{name}</h2>
                 <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                <p className='font-bold'>{price} Coin</p>
                 <div className="card-actions justify-end">
-                    <button className="btn btn-primary">Buy Now</button>
+                    <button disabled={choosePlayer} onClick={() => {
+                        if(coin < price){
+                            alert('Not enough Coin')
+                            return
+                        }
+                        setChoosePlayer(true)
+                        const newBalance = coin - price
+                        setCoin(newBalance)
+                    }} className="btn btn-primary">{choosePlayer ? 'Selected' : 'Choose Player'}</button>
                 </div>
             </div>
         </div>

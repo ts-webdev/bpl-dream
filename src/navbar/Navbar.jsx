@@ -1,7 +1,7 @@
 import React from 'react';
 import navImg from '../assets/logo.png'
 import coinImg from '../assets/currency.png'
-const Navbar = () => {
+const Navbar = ({coin}) => {
     return (
         <div className="navbar pt-7">
             <div className="flex-1">
@@ -15,7 +15,7 @@ const Navbar = () => {
                     <li><a>Schedules</a></li>
                     <li className='border border-gray-100 rounded-lg'>
                         <div className='py-2 px-3'>
-                            <p className='font-bold text-black'><span>0</span> Coin</p>
+                            <p className='font-bold text-black'><span>{coin}</span> Coin</p>
                             <img src={coinImg} alt=""/>
                         </div>
                     </li>
